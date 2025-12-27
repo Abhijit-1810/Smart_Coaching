@@ -1,0 +1,24 @@
+.dashboard{
+  padding: 30px;
+}
+
+.dash-grid{
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.dash-card{
+  width: 250px;
+  padding: 20px;
+  border-radius: 10px;
+  background:#f3f3f3;
+  text-decoration:none;
+  color:#000;
+  transition:.3s;
+}
+
+.dash-card:hover{
+  transform:scale(1.03);
+  background:#d9e9ff;
+}

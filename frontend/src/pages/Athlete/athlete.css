@@ -1,0 +1,24 @@
+.athlete-dashboard{
+  padding:30px;
+}
+
+.athlete-grid{
+  display:flex;
+  gap:20px;
+  margin-top:20px;
+}
+
+.athlete-card{
+  width:250px;
+  padding:20px;
+  background:#f6f6f6;
+  border-radius:10px;
+  text-decoration:none;
+  color:black;
+  transition:.3s;
+}
+
+.athlete-card:hover{
+  transform:scale(1.03);
+  background:#c9ffd7;
+}
